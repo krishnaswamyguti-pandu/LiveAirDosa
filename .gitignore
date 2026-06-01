@@ -1,0 +1,7 @@
+# System files
+.DS_Store
+Thumbs.db
+
+# Task & log directories
+.system_generated/
+*.log
